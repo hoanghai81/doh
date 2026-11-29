@@ -14839,6 +14839,7 @@ ahzqgr.au-sonpo.co.jp
 ahzrdogdenuok.site
 ahzygy.thesteelshop.com
 ai-personalization-prod-static.demandbase.com
+ai-watch.live
 ai.3.gbl.min.js
 ai.addthis.com
 ai.adtarget.tech
@@ -75309,6 +75310,7 @@ gog.com
 gogaej.momastore.jp
 gogetlinks.net
 goglestape.slowdive.app
+gogoanime.is
 gogofunding.actonservice.com
 gogousenet.com
 gogovapps.actonservice.com
@@ -91405,6 +91407,7 @@ inopu.livingooddailybook.com
 inorbitad.com
 inouva.com
 inova.hrm.healthgrades.com
+inoxmovies.com
 inpa29d7r79.com
 inpage-feed.trackpush.com
 inpage-push.com
@@ -98558,6 +98561,7 @@ kruglyashka.link
 krum.vsct.fr
 krumanunsmote.com
 krurdm.spao.com
+krushmedia.com
 krut.link
 krutilka.net
 krux-sass-helper.js
