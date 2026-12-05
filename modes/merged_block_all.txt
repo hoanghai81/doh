@@ -20221,6 +20221,7 @@ api.construtoradinamica.com.br
 api.contagempro.com.br
 api.content.ad
 api.controlenamao.com.br
+api.cookiewow.com
 api.coolsturando.com.br
 api.corisjulis.com.br
 api.corposaradowear.com.br
@@ -29758,6 +29759,7 @@ blumesoaps.com
 blungerfulgourdarien.cfd
 blunnenwhipray.rest
 bluntnebulous.com
+bluntscalpel.com
 blurbreimbursetrombone.com
 blurredpool.com
 blurtsunbury.cyou
@@ -56021,7 +56023,6 @@ directnews.co.uk
 directoalpaladar.com
 directoffers.go2cloud.org
 directone.xyz
-directory.cookieyes.com
 directory.rottne.com
 directorydessert.com
 directorym.com
@@ -136901,7 +136902,6 @@ panda.moritz-petersen.de
 panda.mvhphotoproject.org
 panda.teraskolmio.fi
 panda.unpublished.app
-pandect.es
 pandieslekach.cyou
 pandora.com
 panel.adsaro.com
@@ -139767,6 +139767,7 @@ pixel-conversion.apps.seabroadnet.com
 pixel-dsp.bidgear.com
 pixel-ed.smadex.com
 pixel-eu.rubiconproject.com
+pixel-events.js
 pixel-frontend.avito.ru
 pixel-img.com
 pixel-manager.js
@@ -200276,6 +200277,7 @@ tag.leaderonline.com
 tag.leadplace.fr
 tag.lexer.io
 tag.liebscher-bracht.com
+tag.lifmo.ai
 tag.littleandlively.com
 tag.livemcq.com
 tag.mabina.it
@@ -224563,6 +224565,7 @@ web-trackers.com
 web-tracking.engagebay.com
 web-visor.com
 web-vitals-analytics.js
+web-vitals-ga4.js
 web-vitals-script.leaderint.workers.dev
 web-vitals-with-attribution.js
 web-vitals.bfops.io
