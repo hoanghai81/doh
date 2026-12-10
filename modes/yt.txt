@@ -54405,6 +54405,7 @@ dd.toponad.com
 dd.ukko.hu
 dd.vanharvey.com
 dd.viator.com
+dd.vinted.lt
 dd.wizzair.com.first-party-js.datadome.co
 dd1.diymianmo.com
 dd133.com
@@ -67691,6 +67692,7 @@ fastenermkt.averydennison.com
 fastenfather.com
 fasterfineart.com
 fasterjson.com
+fastertrain.com
 fastfinch.co
 fastgull.io
 fastidiousenvoy.com
@@ -98768,6 +98770,7 @@ k7j7kk67x5or1le286ew.7tt2bb1vz5549q.cyou
 k7m2xq9p4v.juvel-5.com
 k7m4co459k.com
 k7mq2.originals-shop.co.uk
+k7v3q2.vinted.com
 k7vq2mx9pa.moebel-jack.de
 k864.orovillemr.com
 k8jc6jomk86fji.rest
@@ -102925,6 +102928,7 @@ leadintel.io
 leadintelligence.co.uk
 leadium.com
 leadlab.click
+leadlatte.com
 leadliaison.com
 leadmanagement.leads360.com
 leadmanagement.velocify.com
@@ -103945,6 +103949,7 @@ limnerschaya.com
 limniteunvalid.com
 limonads.net
 limone.iltrovatore.it
+limotrolley.com
 limpet.pioneerlandscapingllc.com
 limpingnet.com
 limsurlier.com
@@ -158898,6 +158903,7 @@ seapolo.com
 seaquake54.com
 searbgbbmeixj.online
 search-ads-api.joongna.com
+search-api.fie.future.net.uk
 search-carousel-widget.snc-prod.aws.cinch.co.uk
 search-converter.com
 search-cookie.aspx
@@ -194940,6 +194946,7 @@ static-ads.adtarget.me
 static-ads.zaloapp.com
 static-analytics.adkernel.com
 static-assets.vanvast.nl
+static-assets.vinted.com
 static-cdn.adblade.com
 static-cdn.hotjar.com
 static-cliff.lol
