@@ -10978,6 +10978,7 @@ adentify.com
 adenza.dev
 adeoplonrprkm.site
 adeprimo.se
+adeptmind.ai
 adeqmedia.com
 adespresso.com
 adeumssp.com
@@ -22093,7 +22094,6 @@ app.dr-machon.de
 app.dreambox.ru.com
 app.drprecoce.com
 app.dtlphx.net
-app.dub.co
 app.e.dowjones.com
 app.e.flukecal.com
 app.e.gettyimages.com
@@ -143754,6 +143754,7 @@ podosupsurge.com
 podph.mielleorganics.com
 podscribe.com
 podsolnu9hi10.com
+podstudioapp.com
 podurankodaked.click
 podwarecystoid.cfd
 poefd.bigbarker.com
@@ -150708,6 +150709,7 @@ readserver.cachefly.net
 readserver.net
 readtargeting.com
 readthedocs-analytics.js
+readthisweb.com
 readto.ru
 ready.capitalbankgroup.com
 ready.curriculumassociates.com
