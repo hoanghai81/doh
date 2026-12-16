@@ -28648,6 +28648,7 @@ benweedstork.com
 benytv.nomadeshop.com
 benzeinlune.com
 benzeinmitts.click
+benzinga.com
 beoecomapim.bang-olufsen.com
 beoedekpynbnd.space
 beoneviet.com
@@ -29526,7 +29527,6 @@ bid.ctv.house
 bid.dr.socdm.com
 bid.g.doubleclick.net
 bid.glass
-bid.js
 bid.novvy.ai
 bid.onetag-sys.com
 bid.openx.net
@@ -36854,7 +36854,6 @@ cdn.taplytics.com
 cdn.tbfos.com
 cdn.tcwrf.com
 cdn.tdimetoden.dk
-cdn.tds.bid
 cdn.teads.tv
 cdn.teleportapi.com
 cdn.tenmax.io
@@ -37948,6 +37947,7 @@ checkout-ss.tryrewave.com
 checkout.ao.com
 checkout.arukereso.hu
 checkout.platekompaniet.no
+checkout.tabby.ai
 checkoutfree.com
 checkpointcharlie.heizung.de
 checkreferrer.io
@@ -48446,6 +48446,7 @@ danny.dannyclosetboutique.com.br
 danorenius.com
 danpy3riac.com
 danseurmicerun.qpon
+danslescoulisses.com
 dantaradiohd.net
 dantbritingd.club
 dantocmiennui-log.baotintuc.vn
@@ -105755,6 +105756,7 @@ linkinformer.js
 linking.venueapp-system.com
 linkkrutgon.com
 linklab.blinklab.com
+linkmil.com
 linkoffers.net
 linkonclick.com
 linkort.insights.md
@@ -149069,6 +149071,7 @@ px.sharethis.com
 px.srvcs.tumblr.com
 px.staticfiles.at
 px.steelhousemedia.com
+px.tds.bid
 px.ucweb.com
 px.vliplatform.com
 px.wp.pl
@@ -152189,6 +152192,7 @@ rayvirtual.com
 raywclwwtxqws.site
 rayxgenlibtcl.space
 razeebisons.com
+razi.sa
 razon.saree02.com
 razzlylyttas.click
 razzweb.com
@@ -172539,6 +172543,7 @@ simonsignal.com
 simpio.com
 simple-affiliate.com
 simple.avaya.com
+simple.gif
 simple.siegelgale.com
 simple.yoursimpleoffer.com
 simple_reach.js
