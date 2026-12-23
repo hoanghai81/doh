@@ -23260,6 +23260,7 @@ app.realnewsnow.com
 app.realz1.cz
 app.recruit.caterermail.com
 app.reelcin.org
+app.refericon.pl
 app.renozee.com
 app.reply.perkinelmer.com
 app.resources.netiq.com
@@ -41012,6 +41013,7 @@ cohesion-latest.min.js
 cohesion-tpo.min.js
 cohesionapps.com
 cohesive.actonservice.com
+cohesivemind.com
 cohfp.chairish.com
 cohkdtcnyipwt.space
 cohorts.boardenhance.com
@@ -59087,6 +59089,7 @@ dogedomzemeism.com
 doggercantala.click
 doggieruvulasenforth.cyou
 doggy.digitalninjas.com
+doghunter.net
 dogmantilers.qpon
 dogo.intel.cn
 dogo.intel.co.jp
