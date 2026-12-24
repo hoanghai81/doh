@@ -55759,6 +55759,7 @@ dd-browser-logs-rum.js
 dd.auspost.com.au
 dd.bellesdemeures.com
 dd.betano.com
+dd.blackhawknetwork.com
 dd.blackhawknetwork.com.first-party-js.datadome.co
 dd.control4.com
 dd.daffodilday.org.nz
@@ -73479,6 +73480,7 @@ friont.xyz
 frippettegmina.com
 frisiigudge.qpon
 friskydoweral.com
+friskyfever.com
 fristtaiahafretter.cfd
 fritq.thatasset.com
 frivol-ads.com
@@ -73923,6 +73925,7 @@ functusmought.com
 fund.eloqua.org
 fundamentalobjected.com
 fundescended.com
+fundguidebook.com
 fundhero.io
 fundiyawned.cyou
 fundraiserprestigedescent.com
@@ -73960,6 +73963,7 @@ funnyangle.info
 funnyangle.pro
 funnycocoa.biz
 funnycocoa.info
+funnyhobby.com
 funnyvot.com
 funoriblithe.space
 funoriskimo.cfd
@@ -101624,6 +101628,7 @@ kefssashery.cyou
 kegbvaptaaeyy.site
 kegfulcreagh.cfd
 kegpjgnbjmnrh.space
+kegsteakhouse.cashstar.com
 kehalim.com
 kehkbsknnedlv.site
 kehyskwilklaa.site
@@ -115531,6 +115536,7 @@ log.seekda.com
 log.sggp.org.vn
 log.shortbread.analytics.console.aws.a2z.com
 log.shortbread.aws.dev
+log.shortbread.console.api.aws
 log.shufoo.net
 log.sina.cn
 log.smartclearpro.com
@@ -145847,6 +145853,7 @@ pix.spot.im
 pix.telekom-dienste.de
 pix.telekom.com
 pix.telekom.de
+pix11.com
 pixad.com.tr
 pixall.min.js
 pixanalytics.com
@@ -157675,6 +157682,7 @@ rotf.lol
 rothermophony.com
 rotondaetherin.com
 rotovator44.top
+rotproof.com
 rotsurroundings.com
 rott.mazlspqnn.ru
 rottencycle.com
@@ -174171,6 +174179,7 @@ showilyaletap.com
 showmebars.com
 showmethat.click
 showmeyouradsnow.com
+showntour.com
 showroom-live.com
 showroom.publift.com
 showroom2.publift.com
@@ -214090,6 +214099,8 @@ tools.ricoh.de
 tools.ricoh.ie
 tools.ricoh.no
 tools.rottne.com
+tools.shortbread.analytics.console.aws.a2z.com
+tools.shortbread.panorama.console.api.aws
 tools.urodazycia.pl
 tools.velpa.pl
 tools.viva.pl
@@ -231640,6 +231651,7 @@ voicewinds.com
 voici.fr
 voicingnarcosenoils.cfd
 void.nicopr.fr
+voidcolor.com
 voidemail.org
 voidgoo.com
 voidnetwork.cloud
