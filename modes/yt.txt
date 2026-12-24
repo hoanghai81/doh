@@ -18072,6 +18072,7 @@ analytics.football360.ir
 analytics.footballdb.com
 analytics.forbetterorworseontbs.com
 analytics.foresee.com
+analytics.formassembly.com
 analytics.formelumo.com
 analytics.formstack.com
 analytics.foroslens.gr
@@ -70926,6 +70927,7 @@ finance.siemens-info.com
 finance.stockwire.de
 finance.tbllem.com
 financefear.com
+financegrab.com
 financepunch.com
 financial-agent.headlines.pw
 financialeducation-info.uchicago.edu
@@ -72149,6 +72151,7 @@ focusameneducation.com
 focuscivilization.com
 focusdate.com
 focusednative.pro
+focusedrider.com
 focusfitwear.com
 focyjtkeuypya.online
 fod-cm-ad-v.webcdn.stream.ne.jp
@@ -115915,6 +115918,7 @@ logpix.php
 logpostback.media.net
 logpv.aspx
 logql.yahoo.co.jp
+logr-in.com
 logr-ingest.com
 logrcv.adseyeservice.com
 logrecorder.php
@@ -182834,6 +182838,7 @@ spicy.timeflic.com
 spicycopy.com
 spicycopy.pro
 spicyframes.com
+spicyprints.com
 spicyrtb.com
 spider-mich.com
 spider-tracker.xiaohongshu.com
@@ -200519,6 +200524,7 @@ static.showheroes.com
 static.site24x7rum.com
 static.site24x7rum.eu
 static.sky-bid.com
+static.slatecdn.net
 static.sleep-bid.com
 static.smartadexchange.net
 static.smartadexchange.xyz
@@ -211832,6 +211838,7 @@ themediagrid.com
 themegoats.com
 themepicker.com
 themercury.com.au
+themerun.com
 themesltd.com
 themftiemipeo.space
 themoneytizer.com
